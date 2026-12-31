@@ -18,3 +18,7 @@ AETHER BETA 1.0 · Windows x64 · [Engine internals](development/ENGINE.md)
 | **Unsupported** | Dolby Vision dynamic metadata, HDR10+ dynamic rendering, Atmos or DTS:X object rendering, HD bitstream passthrough and protected subscription apps requiring their own DRM client. |
 
 Press **I** for the selected streams and decoder. For a reproducible fault, record a short trace in **Settings → Help → Diagnostics**. Keep the report private. [Troubleshooting](user/FAQ.md)
+
+## Files with offset track starts
+
+With a deliberately delayed first video timestamp, a local MP4 can start its picture early and hold the final frame while sound continues. A local MPEG-TS file can report a shortened duration or jump back near the end. Both effects also occurred with the Windows media API alone. In a separate live test, delivering the first video data 2.4 seconds after audio still produced continuous pictures. That test cannot account for every provider.

@@ -41,6 +41,6 @@ Both editions check for updates automatically. AETHER verifies signed metadata a
 
 For setup help, visit [Discussions](https://github.com/vmry/AETHER/discussions) or [Discord](https://discord.gg/qPuH2tN6SN). Use [Issues](https://github.com/vmry/AETHER/issues) for a reproducible bug or a feature request. Keep diagnostic archives private. [Privacy](docs/user/PRIVACY.md) · [Report a vulnerability](SECURITY.md)
 
-To build, clone this repository on Windows, install the SDK in [global.json](global.json) and run the [locked restore, build and tests](docs/development/NATIVE_BUILD.md). See the [roadmap](docs/release/ROADMAP.md) and [contribution guide](CONTRIBUTING.md).
+To build, clone this repository on Windows, install the SDK in [global.json](global.json) and run the [locked restore, build and tests](docs/development/NATIVE_BUILD.md). See the [roadmap](ROADMAP.md) and [contribution guide](CONTRIBUTING.md).
 
 AETHER is licensed under [GPL-3.0-or-later](LICENSE). [Third-party notices](THIRD_PARTY_NOTICES.md) cover bundled components and data sources.

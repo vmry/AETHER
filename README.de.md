@@ -41,6 +41,6 @@ Die [AETHER ENGINE](docs/development/ENGINE.md) verarbeitet Streams, Puffer, Spu
 
 Fragen zur Einrichtung sind in [Discussions](https://github.com/vmry/AETHER/discussions) oder auf [Discord](https://discord.gg/qPuH2tN6SN) willkommen. Melde reproduzierbare Fehler und Wünsche in [Issues](https://github.com/vmry/AETHER/issues). Halte Diagnosearchive privat. [Datenschutz](docs/user/PRIVACY.md#deutsch) · [Sicherheitsproblem melden](SECURITY.md#deutsch)
 
-Klone das Repository unter Windows, installiere das SDK aus [global.json](global.json) und folge der [Bauanleitung mit Tests](docs/development/NATIVE_BUILD.md). [Roadmap](docs/release/ROADMAP.md#deutsch) · [Mitwirken](CONTRIBUTING.md)
+Klone das Repository unter Windows, installiere das SDK aus [global.json](global.json) und folge der [Bauanleitung mit Tests](docs/development/NATIVE_BUILD.md). [Roadmap](ROADMAP.md#deutsch) · [Mitwirken](CONTRIBUTING.md)
 
 AETHER steht unter der [GPL-3.0-or-later](LICENSE). Die [Drittanbieterhinweise](THIRD_PARTY_NOTICES.md) nennen die mitgelieferten Komponenten und Datenquellen.
