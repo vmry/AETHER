@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <DefineConstants Condition="'$(PlayerTests)'=='true'">$(DefineConstants);LOCAL_TEST</DefineConstants>
+    <UseWPF>false</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <UseWinUI>true</UseWinUI>
+    <RootNamespace>AETHER</RootNamespace>
+    <AssemblyName>AETHER</AssemblyName>
+    <ApplicationIcon>../art/AETHER.ico</ApplicationIcon>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained Condition="'$(FrameworkDependentWinUI)'!='true'">true</WindowsAppSDKSelfContained>
+    <WindowsAppSDKSelfContained Condition="'$(FrameworkDependentWinUI)'=='true'">false</WindowsAppSDKSelfContained>
+    <DefineConstants Condition="'$(FrameworkDependentWinUI)'=='true'">$(DefineConstants);SHARED_WINUI</DefineConstants>
+    <SelfContained>true</SelfContained>
+    <WindowsAppSdkBootstrapInitialize>false</WindowsAppSdkBootstrapInitialize>
+    <WindowsAppSDKDeploymentManagerInitialize>false</WindowsAppSDKDeploymentManagerInitialize>
+    <EnableMsixTooling>false</EnableMsixTooling>
+    <PublishTrimmed>false</PublishTrimmed>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.4654" />
+    <ProjectReference Include="../core/AETHER.Core.csproj"/>
+    <ProjectReference Include="../engine/AETHER.Engine.csproj"/>
+    <Compile Include="../engine/windows/**/*.cs" Exclude="../engine/windows/bin/**/*.cs;../engine/windows/obj/**/*.cs" Link="Playback/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../project-links.json" LogicalName="AETHER.links"/>
+    <Content Include="../art/AETHER.ico" CopyToOutputDirectory="PreserveNewest" Link="AETHER.ico"/>
+  </ItemGroup>
+  <ItemGroup Condition="'$(PlayerTests)'=='true'">
+    <Compile Include="../validation/Comparison.cs" Link="Comparison.cs"/>
+  </ItemGroup>
+  <!-- Unpackaged WinUI generates these in TargetDir outside the standard
+       .NET publish file list. Missing resources must fail packaging. -->
+  <Target Name="PublishWinUIResources" AfterTargets="Publish">
+    <ItemGroup>
+      <PreviewResource Include="$(TargetDir)App.xbf;$(TargetDir)MainWindow.xbf;$(TargetDir)$(TargetName).pri"/>
+    </ItemGroup>
+    <Copy SourceFiles="@(PreviewResource)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true"/>
+    <Error Condition="!Exists('$(PublishDir)%(PreviewResource.Filename)%(PreviewResource.Extension)')" Text="Missing compiled WinUI resource %(PreviewResource.Filename)%(PreviewResource.Extension)"/>
+  </Target>
+</Project>

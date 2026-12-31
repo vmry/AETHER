@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../core/AETHER.Core.csproj" />
+    <Compile Include="../validation/UpdateChecks.cs" Link="UpdateChecks.cs"/>
+    <Using Include="System.Security.Cryptography"/>
+  </ItemGroup>
+</Project>

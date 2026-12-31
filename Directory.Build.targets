@@ -1,0 +1,22 @@
+<Project>
+  <!-- The public inventory key is generated in memory by Package.ps1. -->
+  <ItemGroup Condition="'$(MSBuildProjectName)'=='AETHER.Core'">
+    <EmbeddedResource Condition="'$(ReleaseChannel)'=='true'" Include="$(RecoveryLauncher)" LogicalName="AETHER.recovery" />
+    <AssemblyMetadata Include="PreviewInventoryKey" Value="$(PreviewInventoryKey)" />
+  </ItemGroup>
+  <!-- CopyOutputSymbolsToPublishDirectory covers the entry assembly only.
+       Keep the PDBs of project references in the build tree too. -->
+  <Target Name="KeepReleaseSymbolsPrivate" AfterTargets="ComputeFilesToPublish" Condition="'$(ReleaseChannel)'=='true'">
+    <ItemGroup>
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)" Condition="'%(ResolvedFileToPublish.Extension)'=='.pdb'" />
+    </ItemGroup>
+  </Target>
+  <Target Name="ValidateReleaseBuild" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(ReleaseChannel)'=='true' and ('$(PreviewInventoryKey)'=='' or !Exists('$(RecoveryLauncher)') or '$(FrameworkDependentWinUI)'=='true')" Text="The official release needs an inventory key, recovery launcher and bundled runtime." />
+    <Error Condition="'$(WindowsOnly)'!='true'" Text="Only the independent build is supported." />
+    <Error Condition="'$(PreviewInventoryKey)'!='' and '$(PlayerTests)'=='true'" Text="Test entry points must not be used in a sealed build." />
+  </Target>
+  <Target Name="CheckPrivateData" BeforeTargets="PrepareForBuild" Condition="'$(MSBuildProjectName)' == 'AETHER' or '$(MSBuildProjectName)' == 'AETHER.Tests' or '$(MSBuildProjectName)' == 'AETHER.WinUI'">
+    <Exec Command="pwsh -NoLogo -NoProfile -File &quot;$(MSBuildThisFileDirectory)build/Preflight.ps1&quot;"/>
+  </Target>
+</Project>

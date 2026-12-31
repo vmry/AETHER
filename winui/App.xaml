@@ -1,0 +1,25 @@
+<Application x:Class="AETHER.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Application.Resources>
+  <ResourceDictionary>
+   <ResourceDictionary.MergedDictionaries>
+    <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls"/>
+   </ResourceDictionary.MergedDictionaries>
+   <Color x:Key="SystemAccentColor">#FFCF54</Color>
+   <Color x:Key="SystemAccentColorLight2">#FFCF54</Color>
+   <Color x:Key="SystemAccentColorLight1">#FFE19C</Color>
+   <Color x:Key="SystemAccentColorLight3">#F1BD42</Color>
+   <SolidColorBrush x:Key="AccentFillColorDefaultBrush" Color="#FFCF54"/>
+   <SolidColorBrush x:Key="AccentFillColorSecondaryBrush" Color="#FFE19C"/>
+   <SolidColorBrush x:Key="AccentFillColorTertiaryBrush" Color="#F1BD42"/>
+   <SolidColorBrush x:Key="Gold" Color="#FFCF54"/>
+   <SolidColorBrush x:Key="Quiet" Color="#A9AFBC"/>
+   <SolidColorBrush x:Key="Surface" Color="#191B20"/>
+   <SolidColorBrush x:Key="CanvasColor" Color="#0C0D10"/>
+   <Style x:Key="GlyphButton" TargetType="Button">
+    <Setter Property="Width" Value="38"/><Setter Property="Height" Value="36"/>
+    <Setter Property="Padding" Value="0"/><Setter Property="CornerRadius" Value="6"/>
+    <Setter Property="Background" Value="Transparent"/><Setter Property="BorderThickness" Value="0"/>
+   </Style>
+  </ResourceDictionary>
+ </Application.Resources>
+</Application>

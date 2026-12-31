@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="engine/AETHER.Engine.csproj" />
+    <Project Path="core/AETHER.Core.csproj" />
+    <Project Path="winui/AETHER.WinUI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AETHER.Tests.csproj" />
+  </Folder>
+</Solution>

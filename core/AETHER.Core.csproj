@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>AETHER.Core</AssemblyName>
+    <RootNamespace>AETHER</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>$(DefineConstants);AETHER_CORE</DefineConstants>
+    <DefineConstants Condition="'$(FrameworkDependentWinUI)'=='true'">$(DefineConstants);SHARED_WINUI</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="AETHER" />
+    <InternalsVisibleTo Include="AETHER.WinUI" />
+    <InternalsVisibleTo Include="AETHER.Tests" />
+    <EmbeddedResource Include="../src/UpdateRoot.txt" LogicalName="AETHER.updateRoot" />
+    <Compile Include="../src/UpdateFeed.cs;../src/UpdateStore.cs;../src/SignedRelease.cs;../src/UpdateJournal.cs;../src/UpdateApply.cs;../src/Updates.cs;../src/Rescue.cs;../src/Publisher.cs" />
+    <Using Include="AETHER.Ui" Static="true" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.16" />
+    <PackageReference Include="SQLitePCLRaw.provider.winsqlite3" Version="3.0.5" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.16" />
+    <ProjectReference Include="../engine/AETHER.Engine.csproj" />
+    <EmbeddedResource Include="../src/strings.tsv" LogicalName="AETHER.strings.tsv" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../src/Usings.cs;../src/Models.cs;../src/UiText.cs;../src/DisplayLanguage.cs" />
+    <Compile Include="../src/Database.cs;../src/Catalog.cs;../src/Migration.cs;../src/GroupBook.cs;../src/ChannelGroups.cs" />
+    <Compile Include="../src/Import.cs;../src/Xtream.cs;../src/ProgrammeText.cs;../src/Network.cs;../src/Account.cs" />
+    <Compile Include="../src/Dash*.cs;../src/Ts*.cs;../src/Delivery.cs;../src/Slots.cs" />
+    <Compile Include="../src/MediaWorker.cs;../src/DecoderHost.cs;../src/PlayerClient.cs;../src/PlayerMailbox.cs" />
+    <Compile Include="../src/Playback.cs;../src/PlaybackSlot.cs;../src/PlaybackMetrics.cs;../src/EngineOptions.cs;../src/TraceLog.cs;../src/Displays.cs" />
+    <Compile Include="../src/Recorder.cs;../src/LiveCapture.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/vmry/AETHER",
+  "issues": "https://github.com/vmry/AETHER/issues",
+  "discussions": "https://github.com/vmry/AETHER/discussions",
+  "reportBug": "https://github.com/vmry/AETHER/issues/new?template=bug.yml",
+  "suggest": "https://github.com/vmry/AETHER/issues/new?template=feature.yml",
+  "securityContact": "https://github.com/vmry/AETHER/security/advisories/new",
+  "discord": "https://discord.gg/qPuH2tN6SN",
+  "downloads": "https://github.com/vmry/AETHER/releases",
+  "publicRoadmap": "https://github.com/vmry/AETHER/blob/main/ROADMAP.md",
+  "onlineDocs": "https://github.com/vmry/AETHER/blob/main/docs/USER_GUIDE.md",
+  "onlineFaq": "https://github.com/vmry/AETHER/blob/main/docs/user/FAQ.md",
+  "onlineNotes": "https://github.com/vmry/AETHER/blob/main/docs/release/RELEASE_NOTES.md",
+  "security": "https://github.com/vmry/AETHER/security/policy",
+  "privacy": "https://github.com/vmry/AETHER/blob/main/docs/user/PRIVACY.md"
+}

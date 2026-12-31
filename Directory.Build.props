@@ -1,0 +1,34 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <Deterministic>true</Deterministic>
+    <Product>AETHER BETA 1.0</Product>
+    <Version>1.0.0-beta.1</Version>
+    <WindowsOnly>true</WindowsOnly>
+    <DefineConstants Condition="'$(PreviewInventoryKey)'!=''">$(DefineConstants);SEALED_PREVIEW</DefineConstants>
+    <!-- Only sealed, self-contained packages embed an update recovery launcher. -->
+    <DefineConstants Condition="'$(ReleaseChannel)'=='true'">$(DefineConstants);PUBLIC_BETA</DefineConstants>
+    <DefineConstants>$(DefineConstants);WINDOWS_ONLY</DefineConstants>
+    <BaseOutputPath>bin\WindowsOnly\</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj\WindowsOnly\</BaseIntermediateOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+    <!-- git archive expands REVISION. A normal checkout uses the SDK's Git metadata. -->
+    <ArchiveRevision Condition="Exists('$(MSBuildThisFileDirectory)REVISION')">$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)REVISION').Trim())</ArchiveRevision>
+    <SourceRevisionId Condition="'$(SourceRevisionId)' == '' and $([System.Text.RegularExpressions.Regex]::IsMatch('$(ArchiveRevision)', '^[0-9a-f]{40}$'))">$(ArchiveRevision)</SourceRevisionId>
+    <FileVersion>1.0.0.37</FileVersion>
+    <Copyright>Copyright © AETHER contributors</Copyright>
+    <Authors>AETHER contributors</Authors>
+    <Description>Open-Source IPTV &amp; Media Player for Windows</Description>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <Using Include="System.Net.Http" />
+  </ItemGroup>
+</Project>

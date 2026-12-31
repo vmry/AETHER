@@ -1,0 +1,8 @@
+* text=auto eol=lf
+REVISION text eol=lf export-subst
+*.png binary
+*.ico binary
+*.iss text eol=crlf
+*.ps1 text eol=lf
+licenses/** -text
+LICENSE -text

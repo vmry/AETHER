@@ -1,0 +1,23 @@
+name: Suggest a feature · Idee einreichen
+description: Describe the task you want to make easier. · Welche Aufgabe möchtest du vereinfachen?
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep this public request free of addresses, account details and private media.
+        Bitte veröffentliche keine Adressen, Kontodaten oder privaten Medien.
+        [Security concern? · Sicherheitsproblem?](https://github.com/vmry/AETHER/security/policy)
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do? · Was möchtest du erreichen?
+      description: Which step is difficult today? · Welcher Schritt ist heute umständlich?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How would you know it works? · Woran erkennst du eine gute Lösung?
+    validations:
+      required: true

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>AETHER.Tests</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../core/AETHER.Core.csproj" />
+    <ProjectReference Include="../../engine/AETHER.Engine.csproj" />
+    <Compile Include="../../engine/windows/*.cs" />
+  </ItemGroup>
+</Project>

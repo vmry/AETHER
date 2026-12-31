@@ -1,0 +1,681 @@
+save	Save	Speichern
+cancel	Cancel	Abbrechen
+close	Close	Schließen
+range	Check the values and the allowed ranges.	Bitte Werte und zulässige Bereiche prüfen.
+failed	The operation failed. Check the source, path and permissions.	Vorgang fehlgeschlagen. Bitte Quelle, Pfad und Berechtigungen prüfen.
+unavailable	This resource is unavailable.	Diese Ressource ist nicht verfügbar.
+cancelled	Cancelled or timed out.	Abgebrochen oder Zeitlimit erreicht.
+auth	Access denied. Check your credentials.	Zugriff verweigert. Bitte Anmeldedaten prüfen.
+tooLarge	The input exceeds the safety limit.	Die Eingabe überschreitet die Sicherheitsgrenze.
+blocked	Network target blocked. Enable LAN only for trusted sources.	Netzwerkziel blockiert. LAN nur für vertrauenswürdige Quellen erlauben.
+dvRenderer	Dolby Vision 5 requires gpu-next. Choose automatic output.	Dolby Vision 5 braucht gpu-next. Bitte automatische Videoausgabe wählen.
+networkError	Connection failed. Check network and provider.	Verbindung fehlgeschlagen. Netzwerk und Anbieter prüfen.
+urlError	Unsupported or invalid address.	Ungültige oder nicht unterstützte Adresse.
+xmlError	Invalid XMLTV or forbidden document type.	Ungültiges XMLTV oder unzulässiger Dokumenttyp.
+dbError	Database error. Check disk space and database integrity.	Datenbankfehler. Speicherplatz und Datenbank prüfen.
+vaultError	Windows could not unlock these data.	Windows konnte diese Daten nicht entschlüsseln.
+engineError	Player unavailable. Check your installation and graphics driver.	Player nicht verfügbar. Prüfe Installation und Grafiktreiber.
+workerLost	The playback process stopped.	Der Wiedergabeprozess wurde beendet.
+badHeader	Invalid or unsafe HTTP header.	Ungültiger oder unsicherer HTTP-Header.
+empty	No usable entries found.	Keine nutzbaren Einträge gefunden.
+newDatabase	This profile requires a newer version.	Dieses Profil benötigt eine neuere Version.
+limit	This provider’s connection limit has been reached.	Das Verbindungslimit dieses Anbieters ist erreicht.
+testUdp	Check this protocol by playing the source after import.	Dieses Protokoll nach dem Import durch Abspielen prüfen.
+directOnly	Use the online HLS address as a direct stream.	Die Online-HLS-Adresse als direkten Stream eintragen.
+origin	Unexpected update source.	Unerwartete Update-Quelle.
+space	Less than 256 MiB available.	Weniger als 256 MiB verfügbar.
+folderError	Choose a local folder.	Bitte einen lokalen Ordner auswählen.
+invalidTime	Check start and end times. Maximum 48 hours.	Start und Ende prüfen. Maximal 48 Stunden.
+conflict	This recording would exceed your connection limit.	Diese Aufnahme überschreitet das Verbindungslimit.
+unsupported	Unsupported by this source or decoder.	Von Quelle oder Decoder nicht unterstützt.
+instance	AETHER is already open.	AETHER ist bereits geöffnet.
+home	Home	Startseite
+live	Live TV	Live-TV
+guide	TV guide	Programmführer
+films	Movies	Filme
+series	Series	Serien
+favorites	Favorites	Favoriten
+recordings	Recordings	Aufnahmen
+history	History	Verlauf
+settings	Settings	Einstellungen
+search	Search	Suche
+offline	Offline	Offline
+expandNav	Show navigation labels	Navigation mit Text anzeigen
+earlierGuide	Four hours earlier	Vier Stunden zurück
+laterGuide	Four hours later	Vier Stunden vor
+sidebar	Toggle sidebar	Seitenleiste umschalten
+reminder	Reminder	Erinnerung
+exitRecording	Closing AETHER stops the current recordings. Exit?	Beim Beenden werden laufende Aufnahmen gestoppt. Beenden?
+next	Next	Weiter
+previous	Previous	Zurück
+back	Back 10 seconds	10 Sekunden zurück
+forward	Forward 10 seconds	10 Sekunden vor
+episodes	Episodes	Episoden
+hidden	Hidden	Ausgeblendet
+new	Recently added	Neu hinzugefügt
+recent	Recent channels	Zuletzt gesehen
+started	Series in progress	Begonnene Serien
+resume	Continue watching	Weiterschauen
+now	On now	Jetzt im TV
+later	Up next	Danach
+add	Add source	Quelle hinzufügen
+open	Open	Öffnen
+edit	Edit	Bearbeiten
+remove	Remove	Entfernen
+name	Name	Name
+test	Test connection	Verbindung testen
+import	Import	Importieren
+export	Export	Exportieren
+stop	Stop	Stopp
+refresh	Refresh	Aktualisieren
+choose	Browse	Auswählen
+private	Your library stays on this device. No AETHER account needed.	Deine Bibliothek bleibt auf diesem Gerät. Du brauchst kein AETHER-Konto.
+priorExit	The last session ended unexpectedly. A shutdown or power loss can also cause this. Last window mode	Die letzte Sitzung endete unerwartet. Auch ein Stromausfall oder das Herunterfahren kann dazu führen. Letzter Fensterzustand
+phaseOpen	Main window	Hauptfenster
+phaseDock	Embedded player	Eingebetteter Player
+phaseWindow	Separate player window	Separates Playerfenster
+phaseFull	Fullscreen	Vollbild
+phaseMini	Mini player	Mini-Player
+phasePlayerClosing	Closing the player	Player wurde geschlossen
+skip	Skip for now	Vorerst überspringen
+language	Language	Sprache
+theme	Appearance	Erscheinungsbild
+dark	Dark	Dunkel
+light	Light	Hell
+system	System	System
+busy	Source in use. Try again later.	Quelle in Benutzung. Bitte später erneut versuchen.
+importing	Importing	Import läuft
+testing	Checking connection…	Verbindung wird geprüft …
+writing	Saving library…	Bibliothek wird gespeichert …
+connected	Connection successful	Verbindung erfolgreich
+imported	Import complete	Import abgeschlossen
+summary	Items {0:N0} · Programmes {1:N0} · Duplicates {2:N0} · Invalid {3:N0}	Inhalte {0:N0} · Sendungen {1:N0} · Duplikate {2:N0} · Ungültig {3:N0}
+m3u	M3U / M3U8	M3U / M3U8
+direct	Direct stream	Direkter Stream
+xtream	Xtream Codes	Xtream Codes
+enabled	Enabled	Aktiv
+lan	Allow LAN and multicast for this trusted source	LAN und Multicast für diese vertrauenswürdige Quelle erlauben
+username	Username	Benutzername
+password	Password	Passwort
+apiGuide	Use Xtream guide URL	Xtream-EPG-Adresse verwenden
+playlistHint	Enter a playlist URL or choose a local file.	Playlist-URL eingeben oder eine lokale Datei wählen.
+directHint	HTTP and HTTPS. For trusted direct inputs, enable LAN for UDP, RTP, RTSP, RTMP or SRT.	HTTP und HTTPS. Für vertrauenswürdige Direktquellen mit UDP, RTP, RTSP, RTMP oder SRT den LAN-Zugriff einschalten.
+xtreamHint	Enter your provider’s base URL including the port.	Basisadresse des Anbieters einschließlich Port eingeben.
+advanced	Network and refresh settings	Netzwerk und Aktualisierung
+interval	Hours (0 = manual)	Stunden (0 = manuell)
+connections	Stream limit	Streamlimit
+offset	Guide ± minutes	EPG ± Minuten
+headers	HTTP headers, one per line	HTTP-Header, einer pro Zeile
+headerHint	Example — User-Agent: MyPlayer. Custom headers are restricted to the source origin.	Beispiel — User-Agent: MyPlayer. Eigene Header gelten nur für den Ursprung der Quelle.
+sourceType	Source type	Quellentyp
+address	URL or file	URL oder Datei
+guideOptional	Programme guide (optional)	Programmführer (optional)
+onePerLine	XMLTV, GZ or ZIP · one URL or path per line	XMLTV, GZ oder ZIP · eine URL oder ein Pfad pro Zeile
+required	Enter a name and a valid address.	Name und gültige Adresse eingeben.
+doneSetup	Done	Fertig
+removeSource	Remove this playlist, its guide and personal channel settings? Recordings will remain.	Playlist, EPG und persönliche Sendereinstellungen entfernen? Aufnahmen bleiben erhalten.
+items	items	Inhalte
+wizard	Run setup again	Einrichtung wiederholen
+plain	M3U is plain text. Stream URLs can contain passwords. Export visible entries anyway?	M3U ist unverschlüsselt. Stream-Adressen können Passwörter enthalten. Sichtbare Einträge trotzdem exportieren?
+saved	Saved	Gespeichert
+noResults	No matching items	Keine passenden Inhalte
+tryFilter	Try another search or change the filters.	Versuche eine andere Suche oder ändere die Filter.
+emptyTitle	Bring your own channels	Eigene Sender hinzufügen
+emptyText	Add a playlist or a stream to get started.	Füge eine Playlist oder einen Stream hinzu.
+resetFilter	Clear filters	Filter zurücksetzen
+play	Play	Abspielen
+planned	Scheduled	Geplant
+allStars	All lists	Alle Listen
+allGroups	All groups	Alle Gruppen
+allSources	All sources	Alle Quellen
+group	Group	Gruppe
+allSeasons	All seasons	Alle Staffeln
+season	Season	Staffel
+default	Default order	Standard
+alpha	Title A–Z	Titel A–Z
+sort	Sort	Sortieren
+returnBeforeCapture	Return to Live TV before recording.	Vor Aufnahme zu Live-TV zurückkehren.
+record	Record	Aufnehmen
+multi	Add to MultiView	Zu MultiView hinzufügen
+watched	Watched	Gesehen
+rank	Channel number / position	Sendernummer / Position
+lists	Favorite lists · separate names with a vertical bar	Favoritenlisten · Namen mit senkrechtem Strich trennen
+mapping	XMLTV channel ID	XMLTV-Senderkennung
+noGuide	No guide · assign a channel	Kein EPG · Sender zuordnen
+replay	Catch-up	Nachholen
+noReplay	No supported catch-up link for this programme.	Kein unterstützter Catch-up-Link für diese Sendung.
+once	Once	Einmal
+daily	Daily	Täglich
+weekly	Weekly	Wöchentlich
+start	Start date	Startdatum
+end	End date	Enddatum
+time	Time	Uhrzeit
+repeat	Repeat	Wiederholen
+recordHint	Leave AETHER running and the PC awake. Only record permitted content. Each recording uses a separate connection.	AETHER muss laufen und der PC wach bleiben. Nur erlaubte Inhalte aufnehmen. Jede Aufnahme benötigt eine eigene Verbindung.
+limitHint	Stop playback before recording with this connection limit.	Bei diesem Verbindungslimit zuerst die Wiedergabe stoppen.
+free	free	frei
+removeJob	Delete this entry and any associated recording file?	Eintrag und zugehörige Aufnahmedatei löschen?
+queued	Scheduled	Geplant
+running	Recording	Aufnahme läuft
+done	Finished	Abgeschlossen
+stopped	Stopped	Gestoppt
+interrupted	Interrupted	Unterbrochen
+missed	Missed	Verpasst
+restart	Play from start	Von Anfang an
+volume	Volume	Lautstärke
+playerBusy	The player is busy. Please try again.	Der Player ist ausgelastet. Bitte erneut versuchen.
+unmute	Turn sound on	Ton einschalten
+exitFull	Exit full screen (Esc)	Vollbild verlassen (Esc)
+atLive	Live now	Jetzt live
+returnLive	Go to live edge	Zur Live-Position
+endCapture	Stop recording	Aufnahme beenden
+pause	Play / pause	Wiedergabe / Pause
+mute	Mute	Stummschalten
+seek	Seek	Spulen
+shot	Screenshot	Bildschirmfoto
+tracks	Audio and subtitles	Ton und Untertitel
+video	Video	Video
+diagnostics	Diagnostics	Diagnose
+layout	Toggle inset for two streams	Nebenbild bei zwei Streams umschalten
+pip	Mini player · always on top	Mini-Player · immer im Vordergrund
+leaveMini	Exit mini player	Mini-Player verlassen
+fullscreen	Full screen	Vollbild
+maxTiles	MultiView supports up to four tiles.	MultiView unterstützt bis zu vier Bilder.
+connecting	Connecting…	Verbinden …
+reconnect	Reconnecting	Neuer Versuch
+buffering	Buffering	Puffern
+paused	Paused	Pausiert
+audio	Audio track	Tonspur
+subs	Subtitles	Untertitel
+device	Audio output	Audioausgabe
+off	Off	Aus
+external	Open subtitles	Untertitel öffnen
+audioDelay	Audio offset (ms)	Tonversatz (ms)
+subDelay	Subtitle offset (ms)	Untertitelversatz (ms)
+subSize	Font size	Schriftgröße
+subPosition	Position %	Position %
+color	Color #RRGGBB	Farbe #RRGGBB
+instant	Track changes apply immediately. Save stores output and subtitle preferences.	Spurwechsel gelten sofort. Speichern übernimmt Ausgabe und Untertiteleinstellungen.
+aspect	Aspect ratio	Seitenverhältnis
+deinterlace	Deinterlace	Deinterlacing
+speed	Speed	Geschwindigkeit
+video-zoom	Zoom	Zoom
+brightness	Brightness	Helligkeit
+contrast	Contrast	Kontrast
+saturation	Saturation	Sättigung
+gamma	Gamma	Gamma
+hue	Hue	Farbton
+reset	Reset	Zurücksetzen
+general	General	Allgemein
+playback	Playback	Wiedergabe
+network	Network	Netzwerk
+timeshift	Timeshift	Timeshift
+storage	Storage & backup	Speicher und Sicherung
+keys	Keyboard shortcuts	Tastenkombinationen
+privacy	Privacy	Datenschutz
+security	Security	Sicherheit
+updates	Updates	Updates
+exportConfig	Export settings	Einstellungen exportieren
+importConfig	Import settings	Einstellungen importieren
+profileHint	Backups and settings require the same Windows account and device. Library metadata is readable in database backups. Video files are separate.	Sicherungen und Einstellungen benötigen dasselbe Windows-Konto und Gerät. Bibliotheksmetadaten sind in Datenbanksicherungen lesbar. Videodateien bleiben separat.
+restartHint	Replace the current settings?	Aktuelle Einstellungen ersetzen?
+restoreHint	Restore the backup and close the app? Restart AETHER to apply it.	Sicherung wiederherstellen und App schließen? AETHER danach neu starten.
+eraseHint	Erase the entire profile and exit? Recordings on disk are kept.	Das gesamte Profil löschen und beenden? Aufnahmedateien bleiben erhalten.
+accent	Accent color	Akzentfarbe
+blue	Blue	Blau
+violet	Violet	Violett
+orange	Orange	Orange
+slim	Compact navigation	Kompakte Navigation
+autoplay	Play next episode automatically	Nächste Folge automatisch abspielen
+buffer	Custom buffer in seconds (1–120)	Eigener Puffer in Sekunden (1–120)
+newSession	Changes apply to new streams.	Änderungen gelten für neue Streams.
+hardware	Hardware decoding with software fallback	Hardwaredekodierung mit Software-Fallback
+videoHint	Aspect, zoom, speed, deinterlacing and color are available during playback.	Seitenverhältnis, Zoom, Tempo, Deinterlacing und Farbe sind während der Wiedergabe einstellbar.
+passthrough	Enable audio passthrough for compatible receivers	Audio-Passthrough für kompatible Receiver
+timeout	Request timeout in seconds (3–180)	Zeitlimit in Sekunden (3–180)
+attempts	Reconnect attempts (0–5)	Wiederholungsversuche (0–5)
+proxy	Use the system proxy	System-Proxy verwenden
+proxyHint	Only enable a trusted proxy. It can change DNS resolution and routing. LAN access is set per source.	Nur vertrauenswürdige Proxys nutzen. Sie können DNS-Auflösung und Routen ändern. LAN-Zugriff gilt pro Quelle.
+sourceHint	Configure refresh intervals, guide feeds, HTTP headers and connection limits for each source.	Aktualisierung, EPG, HTTP-Header und Verbindungslimit werden pro Quelle eingestellt.
+retention	Import past programmes in days (0–60)	Vergangene Sendungen in Tagen importieren (0–60)
+guideHint	Time offset is set per playlist. Edit a channel to assign a different XMLTV ID.	Zeitkorrektur gilt je Playlist. Die XMLTV-ID lässt sich beim Sender ändern.
+folder	Recording folder	Aufnahmeordner
+before	Lead time in minutes (0–120)	Vorlauf in Minuten (0–120)
+after	Extra time in minutes (0–120)	Nachlauf in Minuten (0–120)
+cache	Back buffer per stream in MiB (8–1024)	Rückspulpuffer pro Stream in MiB (8–1024)
+cacheHint	The memory buffer is released on close. Available history depends on bitrate and stream support.	Der Arbeitsspeicher wird beim Schließen freigegeben. Die Zeitspanne hängt von Bitrate und Stream ab.
+backup	Back up library	Bibliothek sichern
+restore	Restore backup	Sicherung wiederherstellen
+resetAll	Erase profile	Profil löschen
+sameKeys	Choose a different key for each action.	Jeder Aktion eine eigene Taste zuweisen.
+keep	Store history, searches and resume positions	Verlauf, Suchbegriffe und Positionen speichern
+art	Fetch artwork from playlists	Bilder aus Playlists laden
+artHint	Artwork hosts can see your IP address. AETHER sends no analytics.	Bildanbieter sehen deine IP-Adresse. AETHER sendet keine Analysedaten.
+forget	Clear history	Verlauf löschen
+forgetHint	Clear viewing history, searches and watched flags?	Verlauf, Suchbegriffe und Gesehen-Markierungen löschen?
+protection	Windows protects the profile key. Never share playlist exports or authenticated links. Use HTTPS where possible.	Windows schützt den Profilschlüssel. Teile keine Playlist-Exporte oder authentifizierten Links. Nutze möglichst HTTPS.
+repository	Trusted GitHub project	Vertrauenswürdiges GitHub-Projekt
+repoHint	GitHub Releases  ·  vmry/AETHER	GitHub Releases  ·  vmry/AETHER
+updateDays	Check interval in days (0 = manual)	Prüfintervall in Tagen (0 = manuell)
+checkUpdate	Check for updates	Nach Updates suchen
+downloadHint	Automatic checks run at startup and every six hours. Verified updates install when you exit and restart AETHER. Playback and recordings take priority. Packages use project signatures independently of Windows code signing.	Automatische Prüfung beim Start und alle sechs Stunden. Geprüfte Updates werden beim Beenden installiert und AETHER startet neu. Wiedergabe und Aufnahmen haben Vorrang. Die Pakete tragen eine eigene Projektsignatur unabhängig von der Windows-Codesignierung.
+autoUpdates	Check and download automatically	Automatisch prüfen und herunterladen
+stableChannel	Stable	Stabil
+betaChannel	Stable and beta	Stabil und Beta
+updateChannel	Update channel	Updatekanal
+updateAvailable	Update available	Update verfügbar
+upgradeNow	Install and restart	Installieren und neu starten
+upgradeLater	Install on exit	Beim Beenden installieren
+upgradeCancel	Cancel scheduled install	Installation abwählen
+upgradeScheduled	Verified. AETHER will update and restart on exit.	Geprüft. Beim Beenden aktualisiert sich AETHER und startet neu.
+upgradePreparing	Verifying the release and preparing the restart…	Freigabe wird geprüft und Neustart vorbereitet …
+updateBusy	Finish playback, recordings and imports first. Close any open dialogs.	Beende zuerst Wiedergabe, Aufnahmen und Importe. Schließe offene Dialoge.
+checkUnavailable	Update check unavailable.	Updateprüfung nicht verfügbar.
+timeLeft	Remaining	Verbleibend
+current	No newer release found.	Keine neuere Veröffentlichung gefunden.
+download	Download update	Update herunterladen
+downloading	Downloading…	Download läuft …
+verified	Download verified.	Download geprüft.
+mismatch	Invalid digest. Download rejected.	Prüfsumme ungültig. Download verworfen.
+missingAsset	No matching x64 installer found.	Kein passender x64-Installer gefunden.
+integrity	Check database	Datenbank prüfen
+checked	Database check passed.	Datenbankprüfung erfolgreich.
+diagnosticHint	Stream statistics are available during playback. Diagnostic data stays on this device.	Stream-Statistiken sind bei der Wiedergabe verfügbar. Diagnosedaten bleiben auf diesem Gerät.
+internal	Internal test build. Not approved for distribution.	Interner Testbuild. Keine Freigabe zur Verteilung.
+betaSignature	The first beta ships without an Authenticode signature. Windows may show an unknown publisher. AETHER verifies update signatures separately.	Die erste Beta hat keine Authenticode-Signatur. Windows kann einen unbekannten Herausgeber anzeigen. AETHER prüft Update-Signaturen separat.
+rights	Use only sources you are authorized to access and record.	Nur Quellen nutzen und aufnehmen, für die eine Berechtigung vorliegt.
+twoTiles	Open exactly two streams to switch between grid and inset.	Für den Wechsel zwischen Raster und Nebenbild zwei Streams öffnen.
+global	Search all categories	Alle Kategorien durchsuchen
+unauthorized	HTTP 401 · Check sign-in details.	HTTP 401 · Anmeldedaten prüfen.
+forbidden	HTTP 403 · The provider denied access.	HTTP 403 · Anbieter verweigert den Zugriff.
+missingStream	HTTP 404 · This stream was not found.	HTTP 404 · Stream nicht gefunden.
+rateLimit	HTTP 429 · Too many requests. Please wait.	HTTP 429 · Zu viele Anfragen. Bitte warten.
+expiredLink	HTTP 410 · The link expired.	HTTP 410 · Der Link ist abgelaufen.
+badRange	HTTP 416 · Range not available.	HTTP 416 · Bereich nicht verfügbar.
+serverFail	Provider server error.	Serverfehler beim Anbieter.
+dnsFail	The server name could not be resolved.	DNS-Auflösung fehlgeschlagen.
+refused	The server refused the connection.	Der Server hat die Verbindung abgelehnt.
+timedOut	The server did not respond in time.	Zeitlimit beim Verbinden erreicht.
+tlsFail	TLS failed. Check the server certificate and clock.	TLS fehlgeschlagen. Serverzertifikat und Uhrzeit prüfen.
+serverEnd	The server ended the live stream.	Der Server hat den Livestream beendet.
+disconnected	The connection was interrupted.	Die Verbindung wurde unterbrochen.
+noData	No playable media received.	Keine abspielbaren Daten empfangen.
+renderFail	Video output could not start.	Videoausgabe konnte nicht starten.
+audioFail	Audio device could not start.	Audiogerät konnte nicht starten.
+decodeFail	Decoder could not start.	Decoder konnte nicht starten.
+accountExpired	This subscription has expired.	Das Abonnement ist abgelaufen.
+accountDisabled	This account is disabled.	Das Konto ist gesperrt.
+auto	Automatic	Automatisch
+liveFormat	Preferred live format	Bevorzugtes Live-Format
+softwareMode	Switching to software decoding	Wechsel zur Softwaredekodierung
+vkRender	Trying Vulkan video output	Wechsel zur Vulkan-Videoausgabe
+safeRender	Switching to Direct3D compatibility mode	Wechsel zur Direct3D-Kompatibilitätsausgabe
+safeAudio	Switching to shared stereo PCM	Wechsel zu Stereo-PCM im geteilten Modus
+alternateFormat	Trying the provider’s other format	Wechsel zum zweiten Anbieterformat
+bufferMode	Buffering profile	Pufferprofil
+lowLatency	Low latency	Niedrige Latenz
+balanced	Balanced	Ausgewogen
+stableBuffer	Maximum stability	Maximale Stabilität
+custom	Custom	Benutzerdefiniert
+decoder	Video decoder	Videodecoder
+renderer	Video output	Videoausgabe
+hdr	HDR processing	HDR-Verarbeitung
+sdrMap	Tone map to SDR · BT.709	Auf SDR abbilden · BT.709
+sourceHintHdr	Prefer source metadata	Quellmetadaten bevorzugen
+exclusive	Exclusive WASAPI device	Exklusiver WASAPI-Zugriff
+audioLayout	PCM channel layout	PCM-Kanäle
+rowHeight	Channel row height (44–56)	Senderzeile in Pixeln (44–56)
+hourWidth	Pixels per hour (160–600)	Pixel pro Stunde (160–600)
+technical	Technical details	Technische Details
+activity	Playback log	Wiedergabeprotokoll
+copyLog	Copy diagnostic codes	Diagnosecodes kopieren
+channels	Channels	Sender
+account	Account status	Kontostatus
+activeStreams	Active connections	Aktive Verbindungen
+validThrough	Expires	Ablaufdatum
+sceneData	Scene metadata	Szenendaten
+tonePolicy	Tone mapping mode	Tonemapping-Modus
+targetInfo	Render target	Renderziel
+framesDropped	Dropped	Verworfen
+framesLate	Late	Verspätet
+hdrWarning	Check Windows HDR and your display. Metadata alone does not confirm HDR output. Native Dolby Vision output is unavailable.	Prüfe Windows-HDR und den Bildschirm. Metadaten allein belegen keine HDR-Ausgabe. Native Dolby-Vision-Ausgabe ist nicht verfügbar.
+pcmHint	Bitstream needs exclusive mode and a compatible receiver. Check the format on the receiver. PCM fallback is possible.	Bitstream erfordert Exklusivmodus und einen geeigneten Receiver. Prüfe das Format am Receiver. Ein Rückfall auf PCM ist möglich.
+technicalShow	Details	Details
+zoomIn	Zoom in	Vergrößern
+zoomOut	Zoom out	Verkleinern
+today	Now	Jetzt
+tuneHint	Select a channel to play	Sender zum Abspielen wählen
+moreTools	More controls	Weitere Funktionen
+migrationBusy	Close the previous player and finish any pending restore before importing your library.	Schließe den bisherigen Player und beende eine ausstehende Wiederherstellung vor dem Import.
+migrated	Library transferred. A backup is stored in MigrationBackups beside the new profile.	Bibliothek übernommen. Die Sicherung liegt neben dem neuen Profil in MigrationBackups.
+migrationStatus	Transferred on	Übernommen am
+migrationFolder	Open migration backups	Migrationssicherungen öffnen
+tagline	Every channel. One place.	Alle Sender an einem Ort.
+mint	Cinema gold	Kinogold
+unfiled	Uncategorised	Ohne Gruppe
+groups	Categories	Kategorien
+clearSearch	Clear search	Suche leeren
+findGroup	Search categories	Kategorien suchen
+groupRecent	Recently used	Zuletzt verwendet
+groupOptions	Category options	Kategorieoptionen
+showHidden	Show hidden categories	Ausgeblendete anzeigen
+editGroup	Edit category	Kategorie bearbeiten
+bySource	Group by provider	Nach Anbieter gruppieren
+counts	Show item counts	Anzahl anzeigen
+starGroup	Favourite categories	Favorisierte Kategorien
+pinGroup	Pin category	Kategorie anheften
+unpin	Unpin	Lösen
+pinned	Pinned	Angeheftet
+hideGroup	Hide category	Ausblenden
+unhide	Show again	Einblenden
+applyGroups	Apply filter	Filter anwenden
+combine	Toggle in multiple selection	Zur Mehrfachauswahl hinzufügen oder entfernen
+panelMode	Category sidebar	Kategorienleiste
+collapse	Collapse	Einklappen
+dockPlayer	Dock player	Player andocken
+undockPlayer	Open in window	Im Fenster öffnen
+groupSelectHint	Ctrl+click to combine categories	Mit Strg+Klick Kategorien kombinieren
+securityWaiting	Private vulnerability reporting is not available yet. Keep security details out of Issues and Discord.	Vertrauliche Sicherheitsmeldungen sind noch nicht verfügbar. Teile keine Sicherheitsdetails in Issues oder auf Discord.
+setupPick	How do you watch?	Wie möchtest du starten?
+setupTypeHint	Choose your source. You can change it on the next screen.	Wähle deine Quelle. Du kannst sie im nächsten Schritt ändern.
+setupNoService	AETHER does not include channels or a subscription.	AETHER enthält keine eigenen Sender und kein Abo.
+episodeShort	Episode	Folge
+remainingTime	left	übrig
+playFromHere	Resume at	Weiter bei
+detach	Open in a separate window	In eigenem Fenster öffnen
+stations	Channel list	Senderliste
+resize	Adjust panel width	Spaltenbreite anpassen
+goBack	Go back  Alt + Left	Zurück  Alt + Links
+goForward	Go forward  Alt + Right	Vorwärts  Alt + Rechts
+help	Help & support	Hilfe & Support
+onNow	ON AIR	JETZT
+noSchedule	No programme data	Keine Programmdaten
+libraryNav	LIBRARY	BIBLIOTHEK
+personalNav	PERSONAL	PERSÖNLICH
+managementNav	MANAGE	VERWALTUNG
+panelSearch	Search everything	Alles durchsuchen
+all	Search	Suche
+playlists	Sources	Quellen
+about	About AETHER	Über AETHER
+description	Open-source IPTV and media player for Windows	Quelloffener IPTV- und Mediaplayer für Windows
+faq	Frequently asked questions	Häufige Fragen
+faqSearch	Search questions and answers	Fragen und Antworten durchsuchen
+manual	User guide	Handbuch
+support	Get help	Support & Kontakt
+roadmap	Roadmap	Roadmap
+licenses	Open-source licence	Open-Source-Lizenz
+releaseNotes	Release notes	Versionshinweise
+contactHint	Keep login details, playlist links, reports and backups out of public channels.	Teile keine Zugangsdaten, Playlist-Links, Berichte oder Sicherungen in öffentlichen Kanälen.
+createReport	Diagnostic report	Diagnosebericht
+reportPreview	Check the preview before saving. Only the text below is saved locally. Nothing is sent.	Prüfe die Vorschau vor dem Speichern. Nur der folgende Text wird lokal gespeichert. Es wird nichts gesendet.
+web_repository	GitHub repository	GitHub-Repository
+web_issues	GitHub Issues	GitHub Issues
+web_discussions	GitHub Discussions	GitHub Discussions
+web_reportBug	Report a bug	Fehler melden
+web_suggest	Suggest a feature	Funktion vorschlagen
+web_securityContact	Report a security issue	Sicherheitsproblem melden
+web_discord	AETHER Discord	AETHER Discord
+web_downloads	Downloads	Downloads
+community	Community	Community
+helpChat	Talk to other viewers on Discord.	Tausche dich im Chat mit anderen aus.
+web_publicRoadmap	Public roadmap	Öffentliche Roadmap
+web_onlineDocs	Documentation	Dokumentation
+online	Online	Online
+multiHint	Open the channel menu and choose Add to MultiView. The tile title selects audio.	Öffne das Sendermenü und wähle Zu MultiView hinzufügen. Der Bildtitel wählt den Ton.
+keysHint	Single keys in the player. Ctrl + K opens search, Ctrl + G opens categories, Alt + ← or → navigates, F1 opens help.	Einzeltasten im Player. Strg + K öffnet die Suche, Strg + G die Kategorien, Alt + ← oder → navigiert, F1 öffnet die Hilfe.
+web_onlineFaq	FAQ online	FAQ online
+web_onlineNotes	Release notes online	Release Notes online
+pageLoading	Loading library …	Bibliothek wird geladen …
+retryPage	Try again	Erneut versuchen
+selectedState	Selected	Ausgewählt
+notSelectedState	Not selected	Nicht ausgewählt
+publicOnly	Allowed · public networks only	Erlaubt · nur öffentliche Netze
+systemLanguage	Use system language	Systemsprache verwenden
+langDe	German	Deutsch
+langEn	English	Englisch
+setupGo	Start setup	Einrichtung beginnen
+setupSource	Add IPTV source	IPTV-Quelle hinzufügen
+setupIntro	Use the details from your provider. You can add more sources later.	Halte die Daten deines Anbieters bereit. Weitere Quellen kannst du später hinzufügen.
+setupChoices	Xtream Codes, M3U link or local playlist	Xtream Codes, M3U-Link oder lokale Playlist
+setupServerHint	Enter the server address with its port, without a playlist path. Use HTTPS when available.	Gib die Serveradresse samt Port ohne Playlist-Pfad ein. Nutze nach Möglichkeit HTTPS.
+setupLinkHint	Paste the full playlist link. It may contain login details, so keep it private.	Füge den vollständigen Playlist-Link ein. Er kann Zugangsdaten enthalten. Halte ihn geheim.
+setupFileHint	Choose a local .m3u or .m3u8 file.	Wähle eine lokale Datei mit der Endung .m3u oder .m3u8.
+setupHttp	AETHER follows provider redirects automatically. HTTP can expose your login details.	AETHER folgt Anbieterweiterleitungen automatisch. Bei HTTP können Dritte deine Zugangsdaten mitlesen.
+setupNext	Select a channel on Home or browse the programme guide.	Wähle auf der Startseite einen Sender oder öffne den Programmführer.
+setupDone	Your library is ready	Deine Bibliothek ist bereit
+setupOpen	Open AETHER	AETHER öffnen
+setupLocal	Local M3U file	Lokale M3U-Datei
+setupLink	M3U URL	M3U-URL
+setupServer	Server address	Serveradresse
+setupCheck	Test and import	Prüfen und importieren
+setupStep	Step	Schritt
+setupRun	Checking your source	Quelle wird geprüft
+setupFix	Edit source	Quelle korrigieren
+setupBrowse	Choose file	Datei auswählen
+setupBack	Back	Zurück
+setupWelcome	Welcome to AETHER	Willkommen bei AETHER
+setupPair	of	von
+setupFile	File	Datei
+setupError	Import stopped	Import angehalten
+appMenu	Navigation	Navigation
+setupRetry	Check the source type and server address. For a trusted local server, use Sources → Add → Advanced and review LAN access.	Prüfe Quelltyp und Serveradresse. Für vertrauenswürdige lokale Server kannst du unter Quellen → Hinzufügen → Erweitert den LAN-Zugriff prüfen.
+density	Change channel row height	Senderzeilen höher oder niedriger
+datePick	Choose day	Tag auswählen
+starAdd	Add to favourites	Zu Favoriten hinzufügen
+starRemove	Remove from favourites	Aus Favoriten entfernen
+firstSteps	First steps	Erste Schritte
+helpGroup	Help	Hilfe
+supportGroup	Support	Support
+projectGroup	Project	Projekt
+advancedGroup	Advanced	Erweitert
+ordinaryGroup	Application	Anwendung
+mediaGroup	Library	Bibliothek
+fixes	Playback problems	Wiedergabeprobleme
+legalFull	GNU GPL · original text	GNU GPL · Originaltext
+noticesFull	Third-party notices · original texts	Fremdkomponenten · Originaltexte
+openSolution	Show solution	Lösung anzeigen
+supportDraft	Save a report while the problem is visible. Check it before sharing. AETHER sends nothing automatically.	Speichere einen Bericht, solange das Problem sichtbar ist. Prüfe ihn vor der Weitergabe. AETHER sendet nichts automatisch.
+version	Version	Version
+noContact	No verified online contact has been configured for this build.	Für diese Version ist noch kein bestätigter Online-Kontakt hinterlegt.
+relatedHelp	Help for this setting	Hilfe zu dieser Einstellung
+setupPending	Installation is incomplete. Close AETHER and run the same installer again in this folder. Your library and recordings are stored separately.	Die Installation ist unvollständig. Schließe AETHER und starte dasselbe Setup erneut in diesem Ordner. Bibliothek und Aufnahmen sind getrennt gespeichert.
+publisherMissing	This build has no trusted update key. Online checks and downloads are off.	Dieser Build enthält keinen geprüften Update-Schlüssel. Online-Prüfung und Download sind deaktiviert.
+signatureFailed	The signature, validity period or publisher could not be verified.	Signatur, Gültigkeitszeitraum oder Herausgeber konnten nicht bestätigt werden.
+noJobs	No recordings scheduled	Keine Aufnahmen geplant
+confirm	Confirm action	Aktion bestätigen
+answerNo	No	Nein
+answerYes	Yes	Ja
+wakeNotice	Windows resumed. Recording schedule checked.	Windows ist wieder aktiv. Aufnahmeplan geprüft.
+changedLink	Network changed	Netzwerkverbindung geändert
+systemControls	Windows media controls	Windows-Mediensteuerung
+systemControlsHint	Control playback from Windows without sharing programme titles or addresses.	Steuere die Wiedergabe über Windows. Programmtitel und Adressen bleiben in AETHER.
+systemControlsUnavailable	Windows media controls are unavailable. Use the player controls.	Windows-Mediensteuerung nicht verfügbar. Verwende die Tasten im Player.
+redirectLoop	Too many redirects or a circular redirect. Check the source address.	Zu viele Weiterleitungen oder eine Schleife. Prüfe die Quelladresse.
+olderRelease	This release is older than a verified update or has a different file for that version.	Diese Version ist älter als ein geprüftes Update oder liefert für dieselbe Version eine andere Datei.
+existingUpdate	Choose a new file name. Existing files are kept.	Wähle einen neuen Dateinamen. Vorhandene Dateien bleiben erhalten.
+myMedia	My library	Meine Mediathek
+gettingStarted	Choose a source and start watching in three steps.	In drei Schritten von der Quelle zur ersten Wiedergabe.
+helpPlay	Check the connection, picture or sound.	Prüfe Verbindung, Bild oder Ton.
+helpReport	Prepare a local report for support.	Erstelle einen lokalen Bericht für den Support.
+helpFaq	Find an answer in the offline FAQ.	Durchsuche die Antworten auch ohne Internet.
+groupMulti	Select multiple categories	Mehrere Kategorien auswählen
+copied	Report copied	Bericht kopiert
+projectAccess	Links open in your browser. GitHub may require project access.	Links öffnen sich im Browser. Für GitHub brauchst du ggf. Projektzugriff.
+helpBug	Describe a reproducible problem in the issue form.	Beschreibe einen reproduzierbaren Fehler im Formular.
+helpIdea	Explain what you want to do and what would help.	Erkläre dein Ziel und was dir dabei helfen würde.
+helpDiscuss	Ask a question or share a workflow.	Stelle eine Frage oder tausche Tipps aus.
+helpSearch	Check whether the problem has already been reported.	Sieh nach, ob das Problem schon gemeldet wurde.
+upgradeRetry	The last restart did not finish this update. You can retry it manually.	Der letzte Neustart hat dieses Update nicht abgeschlossen. Du kannst es manuell erneut versuchen.
+updateExpired	Update authorization is outside its validity period. Check your Windows clock and try again. If this persists, check the official releases. Your version is unchanged.	Die Updatefreigabe liegt außerhalb ihres Gültigkeitszeitraums. Prüfe die Windows-Uhr und versuche es erneut. Sieh bei Bedarf in den offiziellen Releases nach. Deine Version bleibt unverändert.
+updateRepair	Update recovery could not finish. Close other copies and restart AETHER. Keep the installation, update and profile folders. If this persists, repair with a verified package.	Die Wiederherstellung ist noch nicht abgeschlossen. Schließe weitere Instanzen und starte AETHER neu. Behalte Installations-, Update- und Profilordner. Verwende bei Bedarf ein geprüftes Paket zur Reparatur.
+uxAccount	Server, username and password from your provider	Server, Benutzername und Passwort deines Anbieters
+uxUrl	Paste a link to your playlist	Link zu deiner Playlist einfügen
+uxDrop	Drop a .m3u or .m3u8 file here or choose it on this PC.	Ziehe eine .m3u- oder .m3u8-Datei hierher oder wähle sie auf diesem PC aus.
+uxDropRow	Drop a file here or browse this PC	Datei hier ablegen oder auf diesem PC auswählen
+uxDropError	Choose one local .m3u or .m3u8 file.	Wähle genau eine lokale .m3u- oder .m3u8-Datei aus.
+uxReveal	Show entry	Eingabe anzeigen
+uxHide	Hide entry	Eingabe verbergen
+uxEditHidden	Edit hidden entries	Verborgene Einträge bearbeiten
+uxItemsRead	Entries read	Gelesene Einträge
+uxFileError	Check that the file is readable and contains a playlist. You can choose a different file without starting over.	Prüfe, ob die Datei lesbar ist und eine Playlist enthält. Du kannst direkt eine andere Datei wählen.
+uxLogo	AETHER setup	AETHER einrichten
+uxChooseType	Choose your source	Wähle deine Quelle
+uxEditSecret	Show or edit	Anzeigen oder bearbeiten
+uxAutoHide	AETHER hides the entry when you leave this field.	AETHER verbirgt die Eingabe, sobald du das Feld verlässt.
+uxSourceGuide	Programme data	Programmdaten
+uxSourceDetails	Connection	Verbindung
+uxSourceManaged	Your sources	Deine Quellen
+uxImportHere	Drop a local playlist here to review it before importing.	Lege hier eine lokale Playlist ab. Du kannst sie vor dem Import prüfen.
+uxAddEntries	Add entries	Einträge hinzufügen
+uxGuideSet	Programme guide added. Review the hidden entry before importing.	Programmführer hinzugefügt. Du kannst den verborgenen Eintrag vor dem Import prüfen.
+uxOriginalURL	The address and any credentials stay hidden until you show them.	Adresse und Zugangsdaten bleiben verborgen, bis du sie einblendest.
+uxLastRefresh	Last refreshed	Zuletzt aktualisiert
+uxImportRunning	Refresh in progress	Aktualisierung läuft
+uxTechnical	Technical settings	Technische Einstellungen
+uxService	Maintenance	Wartung
+uxProfile	Settings on this PC	Einstellungen auf diesem PC
+uxBasics	Language and setup	Sprache und Einrichtung
+uxBackup	Library and preferences	Bibliothek und Einstellungen
+uxDanger	Erase local data	Lokale Daten löschen
+uxProtection	Source credentials	Zugangsdaten der Quellen
+uxNetworkAccess	Network access	Netzwerkzugriff
+uxPlaybackControls	Player controls	Player-Steuerung
+uxConnection	Streaming buffer	Streaming-Puffer
+uxPicture	Decoding and output	Dekodierung und Ausgabe
+uxDevices	Sound output	Tonausgabe
+uxSync	Sync	Synchronisierung
+uxRecordingFolder	Storage location	Speicherort
+uxPadding	Recording times	Aufnahmezeiten
+uxPosition	Appearance and position	Anzeige und Position
+uxSubtitleSample	A quiet evening by the sea.	Ein stiller Abend am Meer.
+uxSample	Preview	Vorschau
+uxUpdatePolicy	Update preferences	Update-Einstellungen
+uxSystemData	This PC	Dieser PC
+uxEngineStatus	Check playback engine	Wiedergabe-Engine prüfen
+uxDeviceReport	Technical report	Technischer Bericht
+uxPending	Unsaved changes	Ungespeicherte Änderungen
+uxDiscard	Discard unsaved changes in this section?	Ungespeicherte Änderungen in diesem Bereich verwerfen?
+uxHotkeyConflict	Choose a different key for each action.	Lege für jede Aktion eine andere Taste fest.
+uxBadColor	Use a colour such as #FFFFFF.	Gib eine Farbe wie #FFFFFF ein.
+uxFieldRange	Allowed range	Zulässiger Bereich
+uxPlaybackDelay	Timing	Zeitversatz
+uxStartup	Startup	Start
+uxQuickHelp	What went wrong?	Was funktioniert nicht?
+uxProblemChannel	Channel won't load	Sender lädt nicht
+uxProblemAudio	Picture but no sound	Bild ohne Ton
+uxProblemGuide	Missing programme guide	EPG fehlt
+uxQuestions	Questions and feedback	Fragen und Austausch
+uxIssues	Bugs and feature requests	Fehler und Wünsche
+uxConfidential	Confidential security reports	Vertrauliche Sicherheitsmeldungen
+uxProject	AETHER online	AETHER im Web
+uxTroubleHint	Select a symptom to see checks and open the relevant settings.	Wähle ein Problem. Du findest dort Prüfschritte und die passenden Einstellungen.
+uxQuickStart	Get started	Einrichten
+uxReportIntro	Review these details before you copy or save them. AETHER sends nothing automatically.	Prüfe die Angaben vor dem Kopieren oder Speichern. AETHER versendet nichts automatisch.
+uxReportSave	Save as text file	Als Textdatei speichern
+uxReportStatus	Data in this report	Inhalt des Berichts
+uxPreviewBuild	AETHER BETA 1.0	AETHER BETA 1.0
+uxPreviewBlocked	This preview uses a separate profile. You can try it without changing your regular AETHER installation. Updates are disabled.	Diese Vorschau verwendet ein separates Profil. Du kannst sie unabhängig von deiner regulären AETHER-Installation testen. Updates sind deaktiviert.
+uxInstalled	Current version	Aktuelle Version
+uxUpdateStatus	Update status	Updatestatus
+uxLastCheck	Last successful check	Letzte erfolgreiche Prüfung
+uxUnchecked	No successful check yet	Noch keine erfolgreiche Prüfung
+uxResumeTransfer	Resume download	Download fortsetzen
+uxResumeHint	AETHER checks any saved data before resuming. The download restarts if the server cannot resume it.	AETHER prüft den gespeicherten Stand vor dem Fortsetzen. Unterstützt der Server dies nicht, beginnt der Download von vorn.
+uxUpdateRecording	A recording is in progress. Installation must wait until it ends.	Eine Aufnahme läuft. Erst nach ihrem Ende kannst du das Update installieren.
+uxRetryInfo	Your previous version is running. Check the release again before retrying.	Deine bisherige Version läuft. Prüfe das Update vor einem erneuten Versuch.
+uxUpdateCheckHint	Check for a newer version on the selected channel.	Suche auf dem gewählten Kanal nach einer neueren Version.
+uxTransferPaused	A previous download was interrupted. Check for updates to continue.	Ein früherer Download wurde unterbrochen. Suche nach Updates, um ihn fortzusetzen.
+uxInstallingHint	If setup was interrupted, close AETHER and run the verified installer again in the existing folder. Keep the profile and update folders.	Falls die Installation unterbrochen wurde, schließe AETHER und starte das geprüfte Setup im selben Ordner erneut. Behalte Profil- und Update-Ordner.
+uxRecoveryTitle	Interrupted installation	Unterbrochene Installation
+uxUpdateRetry	Check again	Erneut prüfen
+uxPreviewInfo	Preview information	Hinweise zur Vorschau
+cinStart	Home	Start
+cinSchedule	Guide	Programm
+cinMine	Library	Mediathek
+cinOptions	More	Mehr
+cinGo	Resume	Fortsetzen
+cinContinue	Continue watching	Weiterschauen
+cinAll	All episodes	Alle Folgen
+cinChannels	Favourite channels	Lieblingssender
+cinNow	Live now	Jetzt live
+cinLater	Up next	Danach
+cinSource	Your source	Deine Quelle
+cinHomeEmpty	What would you like to watch?	Was möchtest du sehen?
+cinHidden	Review filters	Filter prüfen
+cinGroupPin	Keep categories open	Kategorien anheften
+cinGroupClose	Back to channels	Zurück zu Sendern
+cinExtra	more	weitere
+cinWatch	Now playing	Wiedergabe
+cinReturn	Return to player	Zurück zum Player
+cinNoEpisodes	No episodes in this selection	Keine Folgen in dieser Auswahl
+cinSeenStart	Watch again	Erneut ansehen
+cinAllResults	Search everything	Alles durchsuchen
+cinOffers	Programmes	Sendungen
+cinSections	Your library	Deine Mediathek
+cinFavoriteGroups	Favourite categories	Lieblingsgruppen
+cinOnAir	Playing	Läuft
+cinNoGuide	No programme information	Keine Programmdaten
+cinDesign	Kino Preview	Kinovorschau
+cinFinish	Ends at	Endet um
+cinAdjust	Adjust view	Ansicht anpassen
+epgCurrent	Current time	Aktuelle Uhrzeit
+epgNext	Next programme	Nächste Sendung
+epgPrevious	Previous programme	Vorherige Sendung
+epgShort	Short programme	Kurze Sendung
+epgSelect	Use the arrow keys to select a programme. Enter opens details.	Wähle eine Sendung mit den Pfeiltasten aus. Die Eingabetaste öffnet Details.
+epgChooseChannel	Play channel	Sender abspielen
+epgRemind	Remind me	Erinnern
+epgRemindHint	Leave AETHER open so it can remind you. A reminder does not record video.	Lass AETHER geöffnet, damit du die Erinnerung erhältst. Eine Erinnerung startet keine Aufnahme.
+epgEarlier	Earlier	Früher
+epgLater	Later	Später
+epgWhen	Scheduled time	Zeitraum
+epgStopPrompt	End this recording now? AETHER will keep the video captured so far.	Aufnahme jetzt beenden? AETHER behält das bisher aufgezeichnete Video.
+epgNowRecording	Recording now	Laufende Aufnahmen
+epgOnSchedule	Scheduled recordings	Geplante Aufnahmen
+epgReminders	Reminders	Erinnerungen
+epgWatch	Recorded programmes	Aufgezeichnete Sendungen
+epgIncomplete	Interrupted or missed	Unterbrochen oder verpasst
+epgPastReminders	Past reminders	Frühere Erinnerungen
+epgNoFile	Recording file unavailable	Aufnahmedatei nicht verfügbar
+epgSince	Since	Seit
+epgGuideAction	Schedule in guide	Im Programm planen
+epgDataChanged	This entry has changed. Check its current status before editing.	Der Eintrag hat sich geändert. Prüfe vor dem Bearbeiten den aktuellen Status.
+epgDeleteReminder	Remove this reminder?	Diese Erinnerung entfernen?
+epgDeletePlanned	Cancel this scheduled recording?	Diese geplante Aufnahme absagen?
+epgDuration	min	min
+epgLead	Start earlier	Früher starten
+epgTail	Finish later	Später beenden
+epgSourceBusy	Check that a connection is free before the scheduled start.	Prüfe, ob zum geplanten Start eine Verbindung frei ist.
+epgTimeInvalid	Choose a valid local time. Check the clock change on this day.	Wähle eine gültige Ortszeit. Beachte die Zeitumstellung an diesem Tag.
+epgDisplayTime	Display time	Angezeigte Uhrzeit
+epgRecordingSettings	Recording settings	Aufnahmeeinstellungen
+epgNoDetails	No description available for this programme.	Zu dieser Sendung liegt keine Beschreibung vor.
+epgStartClock	Start time	Startzeit
+epgEndClock	End time	Endzeit
+epgAlertScheduled	Reminder saved	Erinnerung gespeichert
+epgCaptureScheduled	Recording scheduled	Aufnahme geplant
+uxSingleItem	item	Inhalt
+cinRemaining	More categories	Weitere Kategorien
+cinStopFirst	Stop the recording before changing channels or closing the player.	Beende zuerst die Aufnahme, um umzuschalten oder den Player zu schließen.
+motionMode	Motion	Bewegung
+motionReduced	Reduced	Reduziert
+pinStations	Dock channel list	Senderliste andocken
+unpinStations	Overlay channel list	Senderliste über dem Bild
+quickSchedule	Coming up	Als Nächstes
+fullSchedule	Open TV guide	Zum Programmführer
+cinChannelsShort	Channels	Sender
+cinMissing	No schedule available	Keine Programmdaten
+cinSelected	Selected	Ausgewählt
+cinPlaying	Playing	Läuft
+studioChecking	AETHER is reading your channel list. You can cancel and change the details.	AETHER liest deine Senderliste. Du kannst abbrechen und die Angaben ändern.
+studioImportIssue	Your entries are still here. Check them and try again.	Deine Eingaben bleiben erhalten. Prüfe sie und versuche es erneut.
+studioFindProblem	Search problems and solutions	Probleme und Lösungen durchsuchen
+studioChannels	Channels and playlists	Sender und Playlists
+studioOffline	Offline help	Offline-Hilfe
+studioTrouble	Get back to watching	Zurück zur Wiedergabe
+studioNeedHelp	Still need help?	Noch Fragen?
+studioContact	Choose a contact	Anlaufstelle wählen
+studioRecentQueries	Recent searches	Letzte Suchanfragen
+studioFirst	Start with your own playlist or provider account.	Starte mit deiner Playlist oder dem Konto deines Anbieters.
+studioGuideTime	Earlier or later in the guide	Programmzeit verschieben
+studioSearchJobs	Recordings and reminders	Aufnahmen und Erinnerungen

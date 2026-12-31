@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions · Fragen
+    url: https://github.com/vmry/AETHER/discussions
+    about: Ask the community about setup or playback. · Fragen zur Einrichtung oder Wiedergabe.
+  - name: Security · Sicherheit
+    url: https://github.com/vmry/AETHER/security/policy
+    about: Read the private reporting instructions first. · Erst die Hinweise zur vertraulichen Meldung lesen.
+  - name: Discord
+    url: https://discord.gg/qPuH2tN6SN
+    about: Community chat · Austausch mit der Community

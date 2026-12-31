@@ -1,0 +1,44 @@
+name: Report a bug · Fehler melden
+description: Help us reproduce a problem in AETHER. · Hilf uns, einen Fehler nachzustellen.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Use synthetic data. Leave out account details, playlist links, personal paths, recordings and diagnostic archives.
+        Dieses Formular ist öffentlich. Nutze Testdaten. Lass Kontodaten, Playlist-Links, persönliche Pfade, Aufnahmen und Diagnosearchive weg.
+        [Security concern? · Sicherheitsproblem?](https://github.com/vmry/AETHER/security/policy)
+  - type: input
+    id: version
+    attributes:
+      label: AETHER version and Windows build · AETHER-Version und Windows-Build
+      description: Settings → Help → Version and updates · Einstellungen → Hilfe → Version und Updates
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition · Ausgabe
+      options:
+        - Installer · Installation
+        - Portable ZIP
+        - Source build · Eigener Build
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · Schritte zum Nachstellen
+      description: Use a public or synthetic example. · Nutze ein öffentliches oder synthetisches Beispiel.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result · Erwartetes und beobachtetes Ergebnis
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: Optional · GPU, driver, display size and scaling · Grafikkarte, Treiber, Auflösung und Skalierung
