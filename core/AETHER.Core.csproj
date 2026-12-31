@@ -13,7 +13,7 @@
     <EmbeddedResource Include="../src/UpdateRoot.txt" LogicalName="AETHER.updateRoot" />
     <Compile Include="../src/UpdateFeed.cs;../src/UpdateStore.cs;../src/SignedRelease.cs;../src/UpdateJournal.cs;../src/UpdateApply.cs;../src/Updates.cs;../src/Rescue.cs;../src/Publisher.cs" />
     <Using Include="AETHER.Ui" Static="true" />
-    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="11.0.1" />
     <PackageReference Include="SQLitePCLRaw.provider.winsqlite3" Version="3.0.5" />
     <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.16" />
     <ProjectReference Include="../engine/AETHER.Engine.csproj" />
