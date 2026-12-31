@@ -24,7 +24,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
-    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.4654" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
     <ProjectReference Include="../core/AETHER.Core.csproj"/>
     <ProjectReference Include="../engine/AETHER.Engine.csproj"/>
     <Compile Include="../engine/windows/**/*.cs" Exclude="../engine/windows/bin/**/*.cs;../engine/windows/obj/**/*.cs" Link="Playback/%(RecursiveDir)%(Filename)%(Extension)" />
