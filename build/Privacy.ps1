@@ -38,7 +38,7 @@ foreach($record in Import-Csv "$PSScriptRoot/evidence/winui-notices.csv"){
 $assets['AETHER.ico']=$assets['art/AETHER.ico']
 function Assert-AetherName([string]$Path) {
     if($runtime.ContainsKey($Path) -and $runtime[$Path] -match '^[a-f0-9]{64}$'){return}
-    if (!$Path -or $Path -match '(^[./\\]|[:\\*?|"<>#]|(^|/)\.\.?(/|$)|(^|/)(Profiles?(?:-Design[0-9]+|[0-9]+)?|AETHER-Design[0-9]+|AppData|MigrationBackups|\.env|\.git|obj|bin|native|artifacts|secrets|credentials|recordings)(/|$)|\.(?:db[0-9-]*|sqlite.*|pfx|p12|user|pem|key|log|private|bak|dmp|mp4|ts|mkv|m3u8?|trbackup|trconfig|7z|zip)(?:$|[.-]))' -and $Path -notmatch '^\.(?:github/(?:ISSUE_TEMPLATE/|workflows/)?[a-zA-Z0-9_-]+\.(?:md|yml)$|gitignore$|gitattributes$|editorconfig$)'){throw 'Private or unexpected filename blocked'}
+    if (!$Path -or $Path -match '(^[./\\]|[:\\*?|"<>#]|(^|/)\.\.?(/|$)|(^|/)(Profiles?(?:-Design[0-9]+|[0-9]+)?|AETHER-Design[0-9]+|AppData|MigrationBackups|\.env|\.git|obj|bin|native|artifacts|secrets|credentials|recordings)(/|$)|\.(?:db[0-9-]*|sqlite.*|pfx|p12|user|pem|key|log|private|bak|dmp|mp4|ts|mkv|m3u8?|trbackup|trconfig|7z|zip)(?:$|[.-]))' -and $Path -notmatch '^\.(?:github/(?:ISSUE_TEMPLATE/|workflows/)?[a-zA-Z0-9_-]+\.(?:md|yml)$|gitignore$|gitattributes$|editorconfig$|mailmap$)'){throw 'Private or unexpected filename blocked'}
 }
 function Assert-AetherData([string]$Name,[byte[]]$Data,[switch]$Executable) {
     Assert-AetherName $Name
